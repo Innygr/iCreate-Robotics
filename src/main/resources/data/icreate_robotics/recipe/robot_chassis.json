@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "ICI",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "C": {
+      "item": "icreate_robotics:robotics_core"
+    }
+  },
+  "result": {
+    "id": "icreate_robotics:robot_chassis",
+    "count": 1
+  }
+}
